@@ -1,0 +1,85 @@
+{
+ "video": "out/final.mp4",
+ "seconds": 59.7,
+ "analysed_fps": 10.0,
+ "frames": 597,
+ "palette": [
+  {
+   "rgb": [
+    21,
+    8,
+    56
+   ],
+   "share": 0.3578
+  },
+  {
+   "rgb": [
+    33,
+    17,
+    73
+   ],
+   "share": 0.3567
+  },
+  {
+   "rgb": [
+    47,
+    31,
+    95
+   ],
+   "share": 0.1772
+  },
+  {
+   "rgb": [
+    67,
+    82,
+    154
+   ],
+   "share": 0.0309
+  },
+  {
+   "rgb": [
+    106,
+    157,
+    186
+   ],
+   "share": 0.0259
+  },
+  {
+   "rgb": [
+    93,
+    56,
+    64
+   ],
+   "share": 0.0202
+  },
+  {
+   "rgb": [
+    201,
+    137,
+    67
+   ],
+   "share": 0.018
+  },
+  {
+   "rgb": [
+    207,
+    202,
+    212
+   ],
+   "share": 0.0133
+  }
+ ],
+ "near_black": 0.2341,
+ "luma_mean": 0.1467,
+ "luma_std": 0.1373,
+ "sat_mean": 0.7541,
+ "flatness": 0.8971,
+ "edge_density": 0.0574,
+ "cam_moving": 0.5671,
+ "cam_speed": 0.223,
+ "activity": 0.8926,
+ "change_area": 0.0218,
+ "events_per_min": 26.13,
+ "cuts_per_min": 7.04,
+ "shot_median_s": 6.9
+}
