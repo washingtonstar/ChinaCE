@@ -1,0 +1,8 @@
+Can artificial intelligence break Bitcoin?
+Short answer: no. AI finds patterns, but Bitcoin's locks are pure mathematics, and no pattern leaks out.
+Every coin is guarded by a signature. A private key makes it; a public key checks it. Reversing that would take today's computers longer than the age of the universe.
+The real danger is a quantum computer. Shor's algorithm turns that impossible step into hours of work.
+Mining is safer. Quantum search only halves the hash's strength, which is still plenty.
+Today's quantum chips have about a thousand noisy qubits. Breaking Bitcoin needs hundreds of thousands to millions of better ones. We're not close, but AI is helping engineers close the gap.
+Roughly a quarter of all bitcoin sits in addresses with exposed public keys. Those coins would be the first targets.
+The fix exists: quantum-resistant signatures, standardized by NIST. Bitcoin just has to upgrade, and move its coins, before the machine arrives.
